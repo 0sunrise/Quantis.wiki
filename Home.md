@@ -14,7 +14,7 @@ I recommend the following spec :
 1 CPU  
 1GB RAM  
 25GB SSD  
-Ubuntu 16.06 or Windows server  
+Ubuntu 16.04 or Windows server  
 
 Q. Windows or Linux?  
 A. You can host masternode both on them. But usually Linux is more cheap.  
