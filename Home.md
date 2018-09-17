@@ -46,7 +46,7 @@ A. There are several possible reasons, check the followings:
  3. The wallet is fully synced.  
  4. 15 confirmations is finished after you sent the collateral.  
 
-Q. I setup my masternode and it keeps going offline, pls help?
+Q. I setup my masternode and it keeps going offline, pls help?  
 A. Logon server, post masternodes status.   
    Status 2--->Check for correct masternode.conf on the local PC and restart quantisd on the VPS.  
    Status 3--->Restart quantisd.  
