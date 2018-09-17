@@ -23,7 +23,7 @@ Q. Can I run multiple Quantis masternodes on one VPS?
 A. No. You need a different server per a Quantis masternode because of the network stability and decentralization. For example, when nodes are concentrated in one area, the network stops when the servers stop due to a disaster or the like.   
 
 Q. Can I configure a dedicated reward address for masternode payouts?  
-A. Yes you can. Add reward address and the ratio in `masternode.conf` on the local PC, then restart the wallet.  
+A. Yes you can. Add reward address and the ratio in `masternode.conf` on the local PC, then restart the wallet and daemon.  
  `label ip:port privatekey collateraltx index rewardaddress ratio`  
 e.g. MN1 111.111.111.111:5050 zxcvbnm12345 238gesv89ssgd3jk 0 Qaaaaaaaa 100  
 
