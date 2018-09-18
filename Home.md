@@ -1,4 +1,14 @@
 ### Quantis FAQ
+#### Staking  
+Q. What is stake?  
+A. It's PoS, one of way of mining.
+
+Q. How can I stake?  
+A. It's simple. The detailed conditions are as follows.  
+* You have enough coins.  
+* The wallet is unlocked(If you have been locked)
+* Running PC 24/7 with opening the wallet.  
+* It takes you 24 hours to mature coins.
 
 #### Hosting Masternode  
 Q. Whats the difference between hotwallet and coldwallet masternode setup?  
