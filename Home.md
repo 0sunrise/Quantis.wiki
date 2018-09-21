@@ -1,4 +1,11 @@
 ### Quantis FAQ
+
+Q. Where can I buy quan?  
+A. Quantis is listed on some exchanges.  
+[TradeOgre](https://tradeogre.com/exchange/BTC-QUAN)  
+[Crex24](https://crex24.com/exchange/QUAN-BTC)  
+[bitBTC](https://bitebtc.com/trade/quan_btc)  
+
 #### Staking  
 Q. What is stake?  
 A. It's PoS, one of way of mining.
@@ -28,6 +35,9 @@ Ubuntu 16.04 or Windows server
 
 Q. Windows or Linux?  
 A. You can host masternode both on them. But usually Linux is more cheap.  
+
+Q. Which masternode platform can I use?  
+A. You can use [GIN platform](https://p.gincoin.io/#!/)  .  
 
 Q. Can I run multiple Quantis masternodes on one VPS?  
 A. No. You need a different server per a Quantis masternode because of the network stability and decentralization. For example, when nodes are concentrated in one area, the network stops when the servers stop due to a disaster or the like.   
