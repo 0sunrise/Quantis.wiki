@@ -4,7 +4,7 @@ Q. Where can I buy quan?
 A. Quantis is listed on some exchanges.  
 [TradeOgre](https://tradeogre.com/exchange/BTC-QUAN)  
 [Crex24](https://crex24.com/exchange/QUAN-BTC)  
-[bitBTC](https://bitebtc.com/trade/quan_btc)  
+
 
 #### Staking  
 Q. What is stake?  
