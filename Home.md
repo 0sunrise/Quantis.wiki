@@ -36,8 +36,16 @@ Ubuntu 16.04 or Windows server
 Q. Windows or Linux?  
 A. You can host masternode both on them. But usually Linux is more cheap.  
 
+Q. How much ROI%?  
+A. You can see the following masternode moitoring sites:  
+[Masternodecap.com](https://masternodecap.com/coins/QUAN)  
+[Nodecheck.io](https://nodecheck.io/currency/QUAN)  
+[LiveCoinWatch](https://www.livecoinwatch.com/price/Quantis-QUAN)  
+[Masternodes.pro](https://masternodes.pro/stats/quan/statistics)  
+
 Q. Which masternode platform can I use?  
-A. You can use [GIN platform](https://p.gincoin.io/#!/)  .  
+A. You can use [GIN platform](https://p.gincoin.io/#!/) or [Masterpool](https://masterpool.one/)  
+
 
 Q. Can I run multiple Quantis masternodes on one VPS?  
 A. No. You need a different server per a Quantis masternode because of the network stability and decentralization. For example, when nodes are concentrated in one area, the network stops when the servers stop due to a disaster or the like.   
@@ -51,7 +59,7 @@ Q. Where do I find the `coin control` options?
 A. See the guide.  
 
 Q. Where do I put the `addnode=#.#.#.#` and where do I find the IPs?  
-A. Usually you don't need this, but when the wallet isn't synced you can solve this problem. You can find the nodes in Block explorer. This `addnode` should be described in `quantis.conf` file.  
+A. Usually you don't need this, but when the wallet isn't synced you can solve this problem. You can find the nodes in [Block explorer](https://quantisexplorer.online/network). This `addnode` should be described in `quantis.conf` file.  
 
 Q. How long does it take for coins to mature so that the masternode keeps staying online after I setup?  
 A. It depends on amount of masternodes. If there are 200 nodes, perharps it takes 4 to 8 hours.
@@ -83,3 +91,6 @@ A. Best to resend collateral to another address and do the output again imo.
 
 Q. If you can make sure to write a spot about it showing not in list in the wallet but is showing on the explorer  
 A. You need to click on `update` in `My masternodes` tab in the local wallet.  
+
+#### Thank you for your cooperation:  
+eosphoros#9821(discord)
