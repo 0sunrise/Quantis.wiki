@@ -93,4 +93,4 @@ Q. If you can make sure to write a spot about it showing not in list in the wall
 A. You need to click on `update` in `My masternodes` tab in the local wallet.  
 
 #### Thank you for your cooperation:  
-eosphoros#9821(discord)
+eosphoros(discord)
