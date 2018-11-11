@@ -92,5 +92,5 @@ A. Best to resend collateral to another address and do the output again imo.
 Q. If you can make sure to write a spot about it showing not in list in the wallet but is showing on the explorer  
 A. You need to click on `update` in `My masternodes` tab in the local wallet.  
 
-#### Thank you for your cooperation:  
+#### Special thanks to:  
 eosphoros(discord)
